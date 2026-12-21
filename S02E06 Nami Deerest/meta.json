@@ -1,0 +1,48 @@
+{
+  "title": "S2E6 - Nami Deerest",
+  "description": "S2:E6 — Saat Nami terkena penyakit misterius, Luffy dan Sanji menjalani misi berbahaya untuk menyelamatkannya. Smoker dan Tashigi menyelidiki pos Angkatan Laut.",
+  "tags": [
+    "Season 2",
+    "S2:E6"
+  ],
+  "sourceFile": "S02E006_NAMI DEEREST.mp4",
+  "segmentTime": 2,
+  "subtitles": [
+    {
+      "id": "indonesia",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesia.vtt",
+      "sourceFile": "internal#s:1 (mov_text)",
+      "cues": 550,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 563,
+      "default": false
+    }
+  ],
+  "posterSource": "netflix:S2E6",
+  "createdAt": "2026-01-01T11:47:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
